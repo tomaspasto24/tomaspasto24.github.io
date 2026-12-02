@@ -171,12 +171,18 @@
 							<p>Cursando actualmente</p>
 						</div>
 					</li>
-					<li class="timeline-item">
-						<img src="./assets/img/ucu.png" alt="Logo de la Universidad Católica del Uruguay">
+					<li class="timeline-item timeline-item--degree">
+						<a class="degree-photo" href="./assets/img/titulo-ingeniero-informatica.jpg"
+							title="Título de Ingeniero en Informática · Universidad Católica del Uruguay">
+							<img src="./assets/img/titulo-ingeniero-informatica.jpg"
+								alt="Título de Ingeniero en Informática de Tomás Silva Pastorini, expedido por la Universidad Católica del Uruguay">
+							<span class="degree-photo__label">Ver título</span>
+						</a>
 						<div>
 							<h3>Ingeniería en Sistemas</h3>
 							<p>Universidad Católica del Uruguay</p>
 							<p>2021 – Diciembre 2025</p>
+							<p class="degree-note">Título de Ingeniero en Informática</p>
 							<a href="https://carreras.ucu.edu.uy/programas/ver/carrera-en-ingenieria-en-informatica--mvd--presencial?variante=1"
 								target="_blank" rel="noopener noreferrer">
 								Plan de estudios <span class="visually-hidden">(se abre en una pestaña nueva)</span>
@@ -576,6 +582,15 @@
 		$(".cert-img-link").magnificPopup({
 			type: "image",
 			gallery: { enabled: true },
+			tClose: "Cerrar (Esc)",
+			tLoading: "Cargando imagen…",
+			image: {
+				tError: "No se pudo cargar la imagen."
+			}
+		});
+
+		$(".degree-photo").magnificPopup({
+			type: "image",
 			tClose: "Cerrar (Esc)",
 			tLoading: "Cargando imagen…",
 			image: {

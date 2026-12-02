@@ -1135,6 +1135,56 @@ button.btn-gold:disabled {
   object-fit: contain;
 }
 
+.timeline-item--degree {
+  align-items: center;
+  grid-template-columns: 168px 1fr;
+}
+
+.degree-photo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.timeline-item--degree .degree-photo img {
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--cream);
+  box-shadow: var(--shadow);
+}
+
+.degree-photo__label {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.degree-photo:hover,
+.degree-photo:focus {
+  text-decoration: none;
+}
+
+.degree-photo:hover .degree-photo__label,
+.degree-photo:focus .degree-photo__label {
+  color: var(--navy);
+}
+
+.degree-note {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 @media (max-width: 700px) {
   .timeline-item {
     grid-template-columns: 1fr;
@@ -1142,6 +1192,10 @@ button.btn-gold:disabled {
 
   .timeline-item img {
     max-width: 180px;
+  }
+
+  .timeline-item--degree .degree-photo {
+    max-width: 220px;
   }
 }
 
