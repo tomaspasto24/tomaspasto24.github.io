@@ -52,6 +52,57 @@
     });
   }
 
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).catch(function () {
+        return legacyCopy(text);
+      });
+    }
+    return legacyCopy(text);
+  }
+
+  function legacyCopy(text) {
+    return new Promise(function (resolve, reject) {
+      var field = document.createElement("textarea");
+      field.value = text;
+      field.setAttribute("readonly", "");
+      field.style.position = "absolute";
+      field.style.left = "-9999px";
+      document.body.appendChild(field);
+      field.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(field);
+      if (ok) resolve();
+      else reject(new Error("copy failed"));
+    });
+  }
+
+  document.querySelectorAll(".copy-btn[data-copy]").forEach(function (button) {
+    var label = button.textContent;
+    var status = button.parentNode.querySelector(".copy-status");
+    var timer = null;
+
+    button.addEventListener("click", function () {
+      copyText(button.getAttribute("data-copy"))
+        .then(function () {
+          button.textContent = "¡Copiado!";
+          button.classList.add("is-copied");
+          if (status) status.textContent = "Email copiado al portapapeles.";
+        })
+        .catch(function () {
+          if (status) status.textContent = "No se pudo copiar. Seleccioná el email manualmente.";
+        })
+        .then(function () {
+          clearTimeout(timer);
+          timer = setTimeout(function () {
+            button.textContent = label;
+            button.classList.remove("is-copied");
+            if (status) status.textContent = "";
+          }, 2000);
+        });
+    });
+  });
+
   function prefersReducedMotion() {
     return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   }

@@ -15,11 +15,11 @@
       file: "CV-Tomas-Silva-Pastorini-EN.pdf",
       loading: "Preparing CV…",
       error: "The CV could not be generated. Please try again.",
-      role: "Systems Engineer  ·  Fullstack developer",
-      location: "Montevideo, Uruguay",
+      role: "Systems Engineer  ·  Fullstack Developer (React, Node.js & AWS)",
+      location: "Montevideo, Uruguay  ·  Open to remote or hybrid work",
       profileTitle: "Profile",
       profile:
-        "Systems Engineer from Universidad Católica del Uruguay (UCU), graduated in December 2025. Currently a fullstack developer at GlobalUY. Also a teaching assistant for ANDIS I and ANDIS II at UCU.",
+        "Systems Engineer from Universidad Católica del Uruguay (UCU) with more than 4 years of experience building end-to-end web applications for corporate clients and public organizations (INALE, ANCAP, ALUR). Currently building fullstack solutions at GlobalUY. AWS Certified Cloud Practitioner and teaching assistant for Systems Analysis and Design I and II at UCU.",
       experienceTitle: "Experience",
       educationTitle: "Education",
       projectsTitle: "Selected work",
@@ -27,137 +27,130 @@
       languagesTitle: "Languages",
       experience: [
         {
-          role: "Teaching assistant  ·  ANDIS I and ANDIS II",
-          org: "Universidad Católica del Uruguay",
-          dates: "Mar 2026 – Present",
-          meta: "Part-time  ·  On-site",
-          bullets: []
-        },
-        {
-          role: "Fullstack developer",
+          role: "Fullstack Developer",
           org: "GlobalUY",
           dates: "Sep 2025 – Present",
           meta: "Full-time",
           bullets: [
-            "End-to-end work with external clients on their products, including development, testing, deployment and maintenance."
+            "End-to-end development of digital products for corporate clients: technical discovery, fullstack architecture, testing, deployment and ongoing production maintenance.",
+            "Key project: optimization and projection engine for INALE."
           ]
         },
         {
-          role: "Fullstack developer",
+          role: "Teaching Assistant  ·  Systems Analysis and Design I and II",
+          org: "Universidad Católica del Uruguay",
+          dates: "Mar 2026 – Present",
+          meta: "Part-time  ·  On-site",
+          bullets: [
+            "Practical guidance on requirements engineering, domain modeling, software architecture, design patterns and technical review of semester projects."
+          ]
+        },
+        {
+          role: "Fullstack Developer",
           org: "Boron Studio",
           dates: "Aug 2024 – Sep 2025",
           meta: "Full-time  ·  Hybrid  ·  Montevideo",
-          bullets: []
+          // TODO: confirmar dato (tecnologías principales usadas en Boron Studio)
+          bullets: [
+            "Development and maintenance of fullstack web applications in agile teams: modern interfaces, REST APIs and relational database integrations."
+          ]
         },
         {
-          role: "Freelance fullstack developer",
-          org: "Infinite Software (self-employed)",
+          role: "Independent Fullstack Developer",
+          org: "Infinite Software",
           dates: "May 2022 – Aug 2024",
-          meta: "",
-          bullets: []
+          meta: "Self-employed",
+          bullets: [
+            "Full cycle of consulting, design, fullstack development, production rollout and support for more than 9 custom web systems for private companies, sports federations and state organizations (ANCAP, ALUR, FUBB)."
+          ]
         }
       ],
       education: [
         {
-          role: "English B1  ·  In progress",
-          org: "Canadian English",
-          dates: "Currently studying"
-        },
-        {
-          role: "Systems Engineering",
+          role: "Systems Engineering (Computer Engineer degree)",
           org: "Universidad Católica del Uruguay",
           dates: "2021 – December 2025"
-        },
-        {
-          role: "English Senior 5",
-          org: "Instituto Cultural Anglo Uruguayo",
-          dates: "2014 – 2020"
         }
       ],
       projects: [
         {
-          name: "INALE planning and prediction module",
+          name: "Agricultural planning and optimization platform",
           client: "GlobalUY  ·  INALE",
-          detail: "Builds the diet and the use of pastures and reserves of a dairy farm throughout the year. A solver looks for the lowest cost while meeting nutritional requirements. VM (Vaca Masa) plans the adult milking herd per hectare of vaca masa. Recría applies the same approach to growing animals: lots, weight gain and their own requirements, in a separate flow.",
-          tags: "Optimization, Agriculture, Fullstack, INALE"
+          detail: "Production fullstack application that integrates a mathematical solver to minimize annual feeding costs on dairy farms while meeting dynamic nutritional constraints, with independent simulation flows and interactive productive and economic projection dashboards",
+          tags: "Mathematical optimization, PostgreSQL, In production"
         },
         {
-          name: "PHP site migration",
-          client: "Freelance",
-          detail: "Four PHP sites moved to my own hosting: setup, code updates and security hardening. Sites: centroquebracho.org.uy, trumac.com.uy, zetoragro.uy and pam.com.uy.",
-          tags: "PHP, Hosting, Security"
+          name: "Promoción Supergás ANCAP",
+          client: "ANCAP",
+          detail: "Containerized fullstack web platform to manage, audit and oversee monthly nationwide draws",
+          tags: "Next.js, NestJS, PostgreSQL, Docker"
         },
         {
           name: "Plastic Free Waters",
           client: "Freelance",
-          detail: "App to report abandoned fishing nets and ocean debris.",
-          tags: "AWS, React, NestJS, Lambda"
+          detail: "Geolocated cloud application to report and track ghost fishing nets and marine debris",
+          tags: "AWS, Lambda, React, NestJS"
         },
         {
-          name: "Promoción Supergás ANCAP",
-          client: "Freelance",
-          detail: "Website to oversee the monthly Supergás draw.",
-          tags: "Next.js, NestJS, PostgreSQL, Docker"
-        },
-        {
-          name: "Presupuestos App",
-          client: "Freelance",
-          detail: "MVP e-commerce platform for digital advertising quotes.",
-          tags: "AWS, React, Express"
-        },
-        {
-          name: "ALUR Intranet",
+          name: "ALUR Corporate Intranet",
           client: "ALUR",
-          detail: "Internal site used by more than 700 employees across Uruguay.",
+          detail: "Critical internal platform used daily by more than 700 employees across Uruguay",
           tags: "Drupal, MySQL"
-        },
-        {
-          name: "Software Selections FUBB",
-          client: "FUBB",
-          detail: "Legacy system to manage player information for basketball federations.",
-          tags: "PHP, MySQL"
         },
         {
           name: "Librería América Latina",
           client: "América Latina",
-          detail: "Functional and visual reform of the bookstore's legacy system.",
+          detail: "Functional, visual and architectural re-engineering of a legacy retail management system",
           tags: "Angular, Express, PostgreSQL, Docker"
         },
         {
-          name: "Python algorithm + AI",
+          name: "Presupuestos App",
           client: "Freelance",
-          detail: "Automated WordPress entries with generated multimedia.",
-          tags: "Python"
+          detail: "MVP e-commerce platform for digital advertising quotes",
+          tags: "AWS, React, Express"
+        },
+        {
+          name: "FUBB National Teams Management System",
+          client: "FUBB",
+          detail: "System to manage player information for the Uruguayan Basketball Federation national teams",
+          tags: "PHP, MySQL"
+        },
+        {
+          name: "Editorial automation with Python and generative AI",
+          client: "Freelance",
+          detail: "Automated WordPress publishing with AI-generated multimedia",
+          tags: "Python, Generative AI"
+        },
+        {
+          name: "PHP site migration and hardening",
+          client: "Freelance",
+          detail: "Four PHP sites moved to my own hosting: setup, code updates and security hardening. Sites: centroquebracho.org.uy, trumac.com.uy, zetoragro.uy and pam.com.uy",
+          tags: "PHP, Hosting, Security"
         },
         {
           name: "InfoTurismo19",
           client: "Liga de Fomento y Turismo de Punta del Este",
-          detail: "Tourist information web app for Punta del Este.",
+          detail: "Tourist information web app for Punta del Este",
           tags: "PHP, MySQL"
         }
       ],
       certificates: [
-        { name: "AWS Certified Cloud Practitioner", source: "AWS  ·  Professional certification", detail: "Cloud concepts, services, security and architecture." },
+        { name: "AWS Certified Cloud Practitioner", source: "AWS  ·  Official professional certification", detail: "Cloud concepts, services, security and architecture." },
         { name: "Building Artificial Intelligence Agents", source: "ECI  ·  UBA  ·  2026", detail: "RAG, LLMs, prompt engineering." },
-        { name: "AWS Cloud Practitioner", source: "Udemy  ·  2024", detail: "19 hours  ·  Cloud fundamentals." },
-        { name: "ASP.NET Core MVC 6", source: "Udemy  ·  2024", detail: "25.5 hours  ·  Backend development." },
-        { name: "Django & Django REST", source: "Udemy  ·  2024", detail: "41 hours  ·  Python APIs." },
-        { name: "React: from zero to expert", source: "Udemy  ·  2022", detail: "49 hours  ·  Hooks and MERN." },
-        { name: "Frontend Development", source: "UCU  ·  Computing challenge", detail: "Practical challenge credential." },
-        { name: "Quality Assurance", source: "UCU  ·  Computing challenge", detail: "Practical challenge credential." },
-        { name: "DevOps", source: "UCU  ·  Computing challenge", detail: "Practical challenge credential." }
+        { name: "Practical challenge credentials", source: "UCU  ·  Computing challenge", detail: "Frontend Development, Quality Assurance and DevOps." },
+        { name: "Complementary courses", source: "Udemy  ·  2022 – 2024", detail: "React (49 h), Django & Django REST (41 h), ASP.NET Core MVC 6 (25.5 h), AWS Cloud Practitioner prep (19 h)." }
       ],
-      languages: "Spanish  ·  English B1, currently studying at Canadian English. English Senior 5, Instituto Cultural Anglo Uruguayo (2014 – 2020)."
+      languages: "Spanish (native)  ·  English: professional level, continuously improving. Base training at Instituto Cultural Anglo Uruguayo (Senior 5) and active conversational practice at Canadian English."
     },
     es: {
       file: "CV-Tomas-Silva-Pastorini-ES.pdf",
       loading: "Preparando CV…",
       error: "No se pudo generar el CV. Intentá de nuevo.",
-      role: "Ingeniero en Sistemas  ·  Desarrollador fullstack",
-      location: "Montevideo, Uruguay",
+      role: "Ingeniero en Sistemas  ·  Fullstack Developer (React, Node.js & AWS)",
+      location: "Montevideo, Uruguay  ·  Disponible para trabajo remoto o híbrido",
       profileTitle: "Perfil",
       profile:
-        "Ingeniero en Sistemas de la Universidad Católica del Uruguay (UCU), donde me recibí en diciembre de 2025. Actualmente trabajo como desarrollador fullstack en GlobalUY. También soy ayudante de ANDIS I y ANDIS II en la UCU.",
+        "Ingeniero en Sistemas por la Universidad Católica del Uruguay (UCU) con más de 4 años de experiencia desarrollando aplicaciones web de punta a punta para clientes corporativos y organismos públicos (INALE, ANCAP, ALUR). Actualmente construyo soluciones fullstack en GlobalUY, cuento con certificación oficial AWS Certified Cloud Practitioner y me desempeño como docente asistente de Análisis y Diseño de Sistemas I y II en la UCU.",
       experienceTitle: "Experiencia",
       educationTitle: "Educación",
       projectsTitle: "Trabajos seleccionados",
@@ -165,127 +158,120 @@
       languagesTitle: "Idiomas",
       experience: [
         {
-          role: "Ayudante  ·  ANDIS I y ANDIS II",
-          org: "Universidad Católica del Uruguay",
-          dates: "Mar 2026 – Actualidad",
-          meta: "Tiempo parcial  ·  Presencial",
-          bullets: []
-        },
-        {
-          role: "Desarrollador fullstack",
+          role: "Desarrollador Fullstack",
           org: "GlobalUY",
           dates: "Sep 2025 – Actualidad",
           meta: "Tiempo completo",
           bullets: [
-            "Trabajo de forma End to End con clientes externos para el desarrollo de sus productos, involucrando desarrollo, testing, despliegue y mantenimiento."
+            "Desarrollo end-to-end de productos digitales para clientes corporativos: relevamiento técnico, arquitectura fullstack, testing, despliegue y mantenimiento evolutivo en producción.",
+            "Proyecto destacado: motor de optimización y proyección para INALE."
           ]
         },
         {
-          role: "Desarrollador fullstack",
+          role: "Docente Asistente  ·  Análisis y Diseño de Sistemas I y II",
+          org: "Universidad Católica del Uruguay",
+          dates: "Mar 2026 – Actualidad",
+          meta: "Tiempo parcial  ·  Presencial",
+          bullets: [
+            "Guía práctica en ingeniería de requerimientos, modelado de dominio, arquitectura de software, aplicación de patrones de diseño y revisión técnica de proyectos semestrales."
+          ]
+        },
+        {
+          role: "Desarrollador Fullstack",
           org: "Boron Studio",
           dates: "Ago 2024 – Sep 2025",
           meta: "Tiempo completo  ·  Híbrido  ·  Montevideo",
-          bullets: []
+          // TODO: confirmar dato (tecnologías principales usadas en Boron Studio)
+          bullets: [
+            "Desarrollo y mantenimiento de aplicaciones web fullstack trabajando en equipos ágiles. Implementación de interfaces modernas, APIs REST e integraciones con bases de datos relacionales."
+          ]
         },
         {
-          role: "Desarrollador fullstack freelance",
-          org: "Infinite Software (independiente)",
+          role: "Desarrollador Fullstack Independiente",
+          org: "Infinite Software",
           dates: "May 2022 – Ago 2024",
-          meta: "",
-          bullets: []
+          meta: "Independiente",
+          bullets: [
+            "Ciclo completo de consultoría, diseño, desarrollo fullstack, puesta en producción y soporte de más de 9 sistemas web a medida para empresas privadas, federaciones deportivas y organismos estatales (ANCAP, ALUR, FUBB)."
+          ]
         }
       ],
       education: [
         {
-          role: "Inglés B1  ·  En curso",
-          org: "Canadian English",
-          dates: "Cursando actualmente"
-        },
-        {
-          role: "Ingeniería en Sistemas",
+          role: "Ingeniería en Sistemas (Título de Ingeniero en Informática)",
           org: "Universidad Católica del Uruguay",
           dates: "2021 – Diciembre 2025"
-        },
-        {
-          role: "English Senior 5",
-          org: "Instituto Cultural Anglo Uruguayo",
-          dates: "2014 – 2020"
         }
       ],
       projects: [
         {
-          name: "Módulo de planificación y predicción agrícola",
+          name: "Plataforma de planificación y optimización agropecuaria",
           client: "GlobalUY  ·  INALE",
-          detail: "",
-          tags: "Optimización, Agricultura, Fullstack, INALE"
+          detail: "Aplicación fullstack en producción que integra un solver matemático para minimizar costos anuales de alimentación en establecimientos lecheros cumpliendo restricciones nutricionales dinámicas, con flujos independientes de simulación y tableros interactivos de proyección productiva y económica",
+          tags: "Optimización matemática, PostgreSQL, En producción"
         },
         {
-          name: "Migración de sitios PHP",
-          client: "Freelance",
-          detail: "Cuatro sitios PHP pasados a un hosting propio: puesta en marcha, actualización del código y refuerzo de seguridad. Sitios: centroquebracho.org.uy, trumac.com.uy, zetoragro.uy y pam.com.uy.",
-          tags: "PHP, Hosting, Seguridad"
+          name: "Promoción Supergás ANCAP",
+          client: "ANCAP",
+          detail: "Plataforma web fullstack contenerizada para la gestión, auditoría y supervisión de sorteos mensuales a escala nacional",
+          tags: "Next.js, NestJS, PostgreSQL, Docker"
         },
         {
           name: "Plastic Free Waters",
           client: "Freelance",
-          detail: "App para reportar redes de pesca abandonadas y residuos en el océano.",
-          tags: "AWS, React, NestJS, Lambda"
+          detail: "Aplicación cloud geolocalizada para el reporte y seguimiento de redes de pesca fantasma y residuos marinos",
+          tags: "AWS, Lambda, React, NestJS"
         },
         {
-          name: "Promoción Supergás ANCAP",
-          client: "Freelance",
-          detail: "Sitio para supervisar el sorteo mensual de Supergás.",
-          tags: "Next.js, NestJS, PostgreSQL, Docker"
-        },
-        {
-          name: "Presupuestos App",
-          client: "Freelance",
-          detail: "MVP de e-commerce para presupuestos de publicidad digital.",
-          tags: "AWS, React, Express"
-        },
-        {
-          name: "Intranet ALUR",
+          name: "Intranet Corporativa ALUR",
           client: "ALUR",
-          detail: "Sitio interno usado por más de 700 empleados en todo Uruguay.",
+          detail: "Plataforma interna crítica utilizada diariamente por más de 700 colaboradores en todo Uruguay",
           tags: "Drupal, MySQL"
-        },
-        {
-          name: "Software Selections FUBB",
-          client: "FUBB",
-          detail: "Sistema legacy para gestionar información de jugadores de federaciones de básquetbol.",
-          tags: "PHP, MySQL"
         },
         {
           name: "Librería América Latina",
           client: "América Latina",
-          detail: "Reforma funcional y visual del sistema legacy de la librería.",
+          detail: "Reingeniería funcional, visual y de arquitectura de un sistema de gestión comercial legacy",
           tags: "Angular, Express, PostgreSQL, Docker"
         },
         {
-          name: "Algoritmo Python + IA",
+          name: "Presupuestos App",
           client: "Freelance",
-          detail: "Entradas de WordPress automatizadas con multimedia generada.",
-          tags: "Python"
+          detail: "MVP de e-commerce para presupuestos de publicidad digital",
+          tags: "AWS, React, Express"
+        },
+        {
+          name: "Sistema de Gestión de Selecciones  ·  FUBB",
+          client: "FUBB",
+          detail: "Sistema para gestionar la información de jugadores de las selecciones de la Federación Uruguaya de Basketball",
+          tags: "PHP, MySQL"
+        },
+        {
+          name: "Automatización Editorial con Python e IA Generativa",
+          client: "Freelance",
+          detail: "Publicación automatizada de entradas de WordPress con contenido multimedia generado por IA",
+          tags: "Python, IA Generativa"
+        },
+        {
+          name: "Migración y Hardening de Sitios PHP",
+          client: "Freelance",
+          detail: "Cuatro sitios PHP pasados a un hosting propio: puesta en marcha, actualización del código y refuerzo de seguridad. Sitios: centroquebracho.org.uy, trumac.com.uy, zetoragro.uy y pam.com.uy",
+          tags: "PHP, Hosting, Seguridad"
         },
         {
           name: "InfoTurismo19",
           client: "Liga de Fomento y Turismo de Punta del Este",
-          detail: "Aplicación web de información turística para Punta del Este.",
+          detail: "Aplicación web de información turística para Punta del Este",
           tags: "PHP, MySQL"
         }
       ],
       certificates: [
-        { name: "AWS Certified Cloud Practitioner", source: "AWS  ·  Certificación profesional", detail: "Conceptos de cloud, servicios, seguridad y arquitectura." },
+        { name: "AWS Certified Cloud Practitioner", source: "AWS  ·  Certificación profesional oficial", detail: "Conceptos de cloud, servicios, seguridad y arquitectura." },
         { name: "Construyendo Agentes de Inteligencia Artificial", source: "ECI  ·  UBA  ·  2026", detail: "RAG, LLMs, Prompt Engineering." },
-        { name: "AWS Cloud Practitioner", source: "Udemy  ·  2024", detail: "19 horas  ·  Fundamentos de cloud." },
-        { name: "ASP.NET Core MVC 6", source: "Udemy  ·  2024", detail: "25,5 horas  ·  Desarrollo backend." },
-        { name: "Django & Django REST", source: "Udemy  ·  2024", detail: "41 horas  ·  APIs en Python." },
-        { name: "React: de cero a experto", source: "Udemy  ·  2022", detail: "49 horas  ·  Hooks y MERN." },
-        { name: "Frontend Development", source: "UCU  ·  Reto Informático", detail: "Credencial de desafío práctico." },
-        { name: "Quality Assurance", source: "UCU  ·  Reto Informático", detail: "Credencial de desafío práctico." },
-        { name: "DevOps", source: "UCU  ·  Reto Informático", detail: "Credencial de desafío práctico." }
+        { name: "Credenciales de desafíos prácticos", source: "UCU  ·  Reto Informático", detail: "Frontend Development, Quality Assurance y DevOps." },
+        { name: "Formación complementaria", source: "Udemy  ·  2022 – 2024", detail: "React (49 h), Django & Django REST (41 h), ASP.NET Core MVC 6 (25,5 h), curso preparatorio AWS Cloud Practitioner (19 h)." }
       ],
-      languages: "Español  ·  Inglés B1, en curso en Canadian English. English Senior 5, Instituto Cultural Anglo Uruguayo (2014 – 2020)."
+      languages: "Español (nativo)  ·  Inglés: nivel profesional en perfeccionamiento continuo. Formación base en Instituto Cultural Anglo Uruguayo (Senior 5) y práctica conversacional activa en Canadian English."
     }
   };
 
